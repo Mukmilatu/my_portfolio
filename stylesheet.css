@@ -1,0 +1,667 @@
+body{ 
+    margin:0;
+    font-family:'Courier New', Courier, monospace;
+}
+
+nav{
+    position:fixed;
+    top: 0;
+    background-color: white;
+    width: 300px;
+    height: 100%;
+    z-index: 2;
+    padding: 20px;
+    display: none;
+}
+.nav{
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav .cancel{
+    font-size: 50px;
+}
+
+nav ul{
+    margin-left: -50px;    
+}
+
+.cancel:hover{
+    background-color: gray;
+    color: white; 
+    cursor: pointer;
+}
+
+nav a{
+    text-decoration: none;
+    color: black;
+    cursor: pointer;
+}
+nav li:hover{
+    background-color: gray;
+    cursor: pointer;
+    color: white;
+}
+
+nav a:hover{
+    color: white;
+
+}
+
+nav img{
+    width: 100px; 
+    border-radius: 5px;
+}
+.heading{
+    display: flex;
+    justify-content: space-between;
+    height: 50px;
+    position: sticky;
+    top:0;
+    background-color: white;
+    
+}
+
+.heading span{ 
+    font-size: 30px;
+    padding: 1rem;
+    height: 30px;
+}
+.heading img{ 
+    border-radius: 50%;
+    padding: 10px;
+    height: 100%;
+}
+.heading span:hover,.heading img:hover{ 
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+.container{
+    padding: 20px;
+}
+
+.first button{
+    width: 100px;
+    border: 0;
+    background-color: white;
+    padding: 10px;
+
+}
+.first button:hover{
+    background-color: black;
+    opacity: 0.4;
+    color: white;
+
+}
+.container .black{
+    background-color: black;
+    color: white;
+}
+
+hr{
+    height: 4px;
+    background-color: grey;
+    border: 0;
+}
+
+.cards{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+}
+
+.cards .card{
+    width: 100%;
+    background-color: white;
+}
+
+.card p, .card h3{
+    padding: 10px;
+}
+
+.card img{
+    width: 100%;
+}
+
+.num ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+li{ 
+    list-style: none;
+    padding: 10px;
+}
+.num ul li:hover{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+.num ul li:active{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+.imgs {
+    display: flex;
+    gap: 10px;
+}
+
+.imgs img{
+    width: 70%;
+}
+
+.skill{
+    width: 100%;
+    background-color: darkgray;
+    height: 2rem;
+}
+
+.per95{
+    width: 95%;
+    background-color: rgb(39, 39, 39);
+    height: 100%;
+    color: white;
+    text-align: center;
+}
+.per85{
+    width: 85%;
+    background-color: rgb(39, 39, 39);
+    height: 100%;
+    color: white;
+    text-align: center;
+}
+.per80{
+    width: 80%;
+    background-color: rgb(39, 39, 39);
+    height: 100%;
+    color: white;
+    text-align: center;
+}
+
+.per95 p, .per85 p, .per80 p{
+    text-align: center;
+    padding: 5px;
+}
+
+.download{
+    background-color: black;
+    border: 0; 
+    height: 2rem;
+    color: white;
+    padding: 0 2rem;
+    font-family: 'Courier New', Courier, monospace;
+    display: block;
+    
+}
+.table{
+    display: flex;
+    gap:10px;
+    
+}
+
+table{
+    width: 100%;
+    /* background-color: white; */
+    border: 1px solid rgb(87, 85, 85);
+    border-collapse: collapse;
+   
+}
+tr{
+    height: 3rem;
+}
+
+td,th{
+    text-align: center;
+    }
+
+td,th{
+    border-bottom:1px solid rgb(87, 85, 85) ;
+    background-color: white;
+}
+
+.th-style-grey{
+    background-color: grey;
+    color: white;
+    height: 4rem;
+    font-size: 1.5rem;
+    border: 0;
+}
+.th-style-blue{
+    background-color: rgb(4, 97, 92);
+    color: white;
+    height: 4rem;
+    font-size: 1.5rem;
+    border: 0;
+}
+
+.price{
+    font-size: 3rem;
+    font-weight: bolder;
+}
+
+.td-pad{
+    padding: 1.5rem;
+}
+
+.td-but{
+    background-color:  rgb(4, 97, 92);
+    border: none;
+    color: white;
+    padding: 10px;
+    width: 100px;
+    
+}
+.td-last{
+    background-color: lightgray;
+    height: 4rem;
+}
+.dark-gray{
+    background-color: darkgray;
+}
+.contact-container{
+    display: flex; 
+    text-align: center;
+}
+
+.flex-item{
+    width: 100%;
+    background-color:rgb(39, 39, 39);
+    padding: 20px;
+    color: white;
+}
+
+.blue-color{
+    background-color:  rgb(4, 97, 92)
+}
+
+.contact-form input{
+    display: block;
+    width: 100%;
+    height: 30px;
+    border: 0; 
+}
+
+.download:hover{
+    cursor: pointer;
+    opacity: 0.75;
+}
+
+.footers{
+    display: flex;
+    gap: 50px;
+    background-color: rgb(82, 82, 82);
+    color: white;
+}
+
+.footers-item{
+    width: 40%;
+}
+
+.blog img{
+    width:100px;
+}
+
+.post{
+    display: flex;
+}
+.post p{
+    margin-left: 10px;
+}
+.tags{
+    width:400px;
+}
+
+.tags button{
+    display: block;
+    float: left;
+    padding: 5px 17px;
+    margin: 10px 3px 0;
+    border: 0;
+}
+ .foot p{
+    color: white;
+    text-align: center;
+ }
+ .foot{
+    background-color: black;
+ }
+
+ @media  (max-width:600px) {
+    body{ 
+        margin:0;
+        font-family:'Courier New', Courier, monospace;
+            }
+    
+    nav{
+        position:fixed;
+        top: 0;
+        background-color: white;
+        width: 300px;
+        height: 100%;
+        z-index: 2;
+        padding: 20px;
+        display: none;
+    }
+    .nav{
+        display: flex; 
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    .nav .cancel{
+        font-size: 50px;
+    }
+    
+    nav ul{
+        margin-left: -50px;    
+    }
+    
+    .cancel:hover{
+        background-color: gray;
+        color: white; 
+        cursor: pointer;
+    }
+    
+    nav a{
+        text-decoration: none;
+        color: black;
+        cursor: pointer;
+    }
+    nav li:hover{
+        background-color: gray;
+        cursor: pointer;
+        color: white;
+    }
+    
+    nav a:hover{
+        color: white;
+    
+    }
+    
+    nav img{
+        width: 100px; 
+        border-radius: 5px;
+    }
+    .heading{
+        display: flex;
+        justify-content: space-between;
+        height: 50px;
+        position: sticky;
+        top:0;
+        background-color: white;
+        
+    }
+    
+    .heading span{ 
+        font-size: 30px;
+        padding: 1rem;
+        height: 30px;
+    }
+    .heading img{ 
+        border-radius: 50%;
+        padding: 10px;
+        height: 100%;
+    }
+    .heading span:hover,.heading img:hover{ 
+        background-color: black;
+        color: white;
+        cursor: pointer;
+    }
+    .container{
+        padding: 20px;
+    }
+    
+    .first button{
+        width: 100px;
+        border: 0;
+        background-color: white;
+        padding: 10px;
+    
+    }
+    .first .hide-but{
+        display: none;
+    }
+    .first button:hover{
+        background-color: black;
+        opacity: 0.4;
+        color: white;
+        cursor: pointer;
+    
+    }
+    .container .black{
+        background-color: black;
+        color: white;
+    }
+    
+    hr{
+        height: 4px;
+        background-color: grey;
+        border: 0;
+    }
+    
+    .cards{
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .cards .card{
+        width: 100%;
+        background-color: white;
+        font-size: 12px;
+    }
+    
+    .card p, .card h3{
+        padding: 10px;
+    }
+    
+    .card img{
+        width: 100%;
+    }
+    
+    .num ul{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        
+    }
+    li{ 
+        list-style: none;
+        padding: 10px;
+    }
+    .num ul li:hover{
+        background-color: black;
+        color: white;
+        cursor: pointer;
+    }
+    .num ul li:active{
+        background-color: black;
+        color: white;
+        cursor: pointer;
+    }
+    
+    .imgs {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    
+    .imgs img{
+        width: 100%;
+    }
+    
+    .skill{
+        width: 100%;
+        background-color: darkgray;
+        height: 2rem;
+    }
+    
+    .per95{
+        width: 95%;
+        background-color: rgb(39, 39, 39);
+        height: 100%;
+        color: white;
+        text-align: center;
+    }
+    .per85{
+        width: 85%;
+        background-color: rgb(39, 39, 39);
+        height: 100%;
+        color: white;
+        text-align: center;
+    }
+    .per80{
+        width: 80%;
+        background-color: rgb(39, 39, 39);
+        height: 100%;
+        color: white;
+        text-align: center;
+    }
+    
+    .per95 p, .per85 p, .per80 p{
+        text-align: center;
+        padding: 5px;
+    }
+    
+    .download{
+        background-color: black;
+        border: 0; 
+        height: 2rem;
+        color: white;
+        padding: 0 2rem;
+        font-family: 'Courier New', Courier, monospace;
+        display: block;
+        
+    }
+    .table{
+        display: flex;
+        gap:10px;
+        flex-direction: column;
+        
+    }
+    
+    table{
+        width: 100%;
+        /* background-color: white; */
+        border: 1px solid rgb(87, 85, 85);
+        border-collapse: collapse;
+       
+    }
+    tr{
+        height: 3rem;
+    }
+    
+    td,th{
+        text-align: center;
+        }
+    
+    td,th{
+        border-bottom:1px solid rgb(87, 85, 85) ;
+        background-color: white;
+    }
+    
+    .th-style-grey{
+        background-color: grey;
+        color: white;
+        height: 4rem;
+        font-size: 1.5rem;
+        border: 0;
+    }
+    .th-style-blue{
+        background-color: rgb(4, 97, 92);
+        color: white;
+        height: 4rem;
+        font-size: 1.5rem;
+        border: 0;
+    }
+    
+    .price{
+        font-size: 3rem;
+        font-weight: bolder;
+    }
+    
+    .td-pad{
+        padding: 1.5rem;
+    }
+    
+    .td-but{
+        background-color:  rgb(4, 97, 92);
+        border: none;
+        color: white;
+        padding: 10px;
+        width: 100px;
+        
+    }
+    .td-last{
+        background-color: lightgray;
+        height: 4rem;
+    }
+    .dark-gray{
+        background-color: darkgray;
+    }
+    .contact-container{
+        display: flex; 
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .flex-item{
+        width: 90%;
+        background-color:rgb(39, 39, 39);
+        padding: 20px;
+        color: white;
+    }
+    
+    .blue-color{
+        background-color:  rgb(4, 97, 92)
+    }
+    
+    .contact-form input{
+        display: block;
+        width: 100%;
+        height: 30px;
+        border: 0; 
+    }
+    
+    .download:hover{
+        cursor: pointer;
+        opacity: 0.75;
+    }
+    
+    .footers{
+        display: flex;
+        gap: 50px;
+        flex-direction: column;
+        background-color: rgb(82, 82, 82);
+        color: white;
+    }
+    
+    .footers-item{
+        width: 300px;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .blog img{
+        width:100px;
+    }
+    
+    
+    .tag{
+        display: flex;
+        flex-wrap: wrap;
+        border: 0;
+    }
+     .foot p{
+        color: white;
+        text-align: center;
+     }
+     .foot{
+        background-color: black;
+     }
+    
+ }
